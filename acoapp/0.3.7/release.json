@@ -1,0 +1,21 @@
+{
+  "component": "acoapp",
+  "version": "0.3.7",
+  "arch": "any",
+  "channel": "piloto",
+  "client_id": null,
+  "download_url": "https://github.com/IDomLaz/ACOREMP_releases/releases/download/acoapp-v0.3.7/acoapp-0.3.7.bin",
+  "asset": "acoapp-0.3.7.bin",
+  "size_bytes": 77412329,
+  "sha256_encrypted": "4ecaf432e71a0cf4ebc0b80bd016f4b0c4d35b54748bd92b94096e54d24a5fc1",
+  "sha256_plain": "7d976368a70c4ec63f8d223f8f8bca0693d919fa97474707bec28201c16075ab",
+  "enc_alg": "aes-256-gcm",
+  "min_from_version": null,
+  "requires_backend": null,
+  "min_schema": null,
+  "source_repo": "https://github.com/IDomLaz/ACOREMP_logistica.git",
+  "source_commit": "041b03701e028d3acccc46d937addbf0a96f605e",
+  "source_tag": "v0.3.7",
+  "published_at": "2026-12-09T09:15:58.5252192Z",
+  "notes": "- Version 0.3.7\n- PreTest a preprod: Intersociedad, D91-D95, consultas de stock, lectura GS1 y limpieza (#14)\n- Docs D93: el encargo de Entrada varia cubre los modelos y la lectura de la respuesta, los casos de fallo con dos documentos, las etiquetas al partir por serie y los errores sin traducir (#3823)\n- Docs: la 0.1.34 (D93, D94 y D95) est├í publicada el 2026-12-02 y la migraci├│n 039, aplicada; sincronizados con el contenedor 4df226e\n- Docs D93: Entrada varia con sublote, serie, versi├│n y caducidad (contrato, dos documentos, encargo #3823); sincronizados con el contenedor 5072a6e\n- Docs: D94 men├║ de inicio personalizable y D95 tama├▒o de la interfaz (contrato, encargos #3675 y #5720, mockups)\n- Docs D92: el backend est├í probado contra X3 (la pantalla de la app, no) y aviso de lo que necesita un cliente para desplegar D91 y D92\n- Docs: la pesta├▒a Intersociedad, source-stock y la b├║squeda por proveedor necesitan el backend 0.1.33, ya publicado; sincronizados con el contenedor b7eaf38\n- D92: devoluci├│n cliente Intersociedad desde devoluciones a proveedor y lote y cantidad del documento de origen (source-stock); docs sincronizados con el contenedor 0a4771c\n- Documentaci├│n de D91: b├║squeda de art├¡culos tambi├®n por el c├│digo y la descripci├│n del proveedor (supplierItems en GET /items y q de los listados; pendiente en la app, backend 0.1.33)"
+}
