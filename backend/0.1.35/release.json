@@ -1,0 +1,21 @@
+{
+  "component": "backend",
+  "version": "0.1.35",
+  "arch": "win-x64",
+  "channel": "piloto",
+  "client_id": null,
+  "download_url": "https://github.com/IDomLaz/ACOREMP_releases/releases/download/backend-v0.1.35-win-x64/acoremp-backend-0.1.35-win-x64.bin",
+  "asset": "acoremp-backend-0.1.35-win-x64.bin",
+  "size_bytes": 50285959,
+  "sha256_encrypted": "78b027837cee9f34eaeb845408f3f0540de5ae0857144a47e2c8fcec0c6f4c30",
+  "sha256_plain": "a98fba99a743230d0c53cad6dce07f4583e92f6954af483266089a71f08b3524",
+  "enc_alg": "aes-256-gcm",
+  "min_from_version": null,
+  "requires_backend": null,
+  "min_schema": 39,
+  "source_repo": "https://github.com/IDomLaz/ACOREMP_backend.git",
+  "source_commit": "e441b2966c7d44c75fcbffe5af22a0b03b842973",
+  "source_tag": "v0.1.35",
+  "published_at": "2026-12-11T07:59:46.2736918Z",
+  "notes": "D113: entregas desde vale de preparación (GET /pick-slips, GET /pick-slips/{slip}/lines y POST /deliveries, feature log.delivery). Mensajes de X3: el tipo 4 (X3 MSGBOX) cuenta como error en todas las escrituras, las entidades HTML se decodifican y los textos llegan sin el prefijo técnico de Sage. GET /stock admite también log.stock_inquiry (Consultas). Para las entregas, en cada dossier de X3: crear la plantilla de importación YSDHAPP, crear y validar en GESAVW las vistas YVSDHPRH, YVSDHPRD y YVSDHALL (con GRANT SELECT si el usuario del backend no tiene el rol del dossier) y autorizar GESSDH. Sin migraciones nuevas de Supabase. Ver docs/Backend/despliegue.md."
+}

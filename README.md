@@ -8,6 +8,7 @@ El canal es el del momento de publicar; el vigente está en Supabase.
 
 | Versión | Arquitectura | Canal | Publicada | SHA-256 del original |
 |---|---|---|---|---|
+| [0.1.35](backend/0.1.35/release.json) | win-x64 | piloto | 2026-12-11 | `a98fba99a743…` |
 | [0.1.34](backend/0.1.34/release.json) | win-x64 | piloto | 2026-12-02 | `2b39d9ce8c3e…` |
 | [0.1.33](backend/0.1.33/release.json) | win-x64 | piloto | 2026-11-26 | `21d68fdc14a3…` |
 | [0.1.32](backend/0.1.32/release.json) | win-x64 | piloto | 2026-11-23 | `77f4b835feac…` |
