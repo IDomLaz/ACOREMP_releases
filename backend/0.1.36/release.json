@@ -1,0 +1,21 @@
+{
+  "component": "backend",
+  "version": "0.1.36",
+  "arch": "win-x64",
+  "channel": "piloto",
+  "client_id": null,
+  "download_url": "https://github.com/IDomLaz/ACOREMP_releases/releases/download/backend-v0.1.36-win-x64/acoremp-backend-0.1.36-win-x64.bin",
+  "asset": "acoremp-backend-0.1.36-win-x64.bin",
+  "size_bytes": 50328600,
+  "sha256_encrypted": "11592f0dbaedb74f3a0018c6430122f6264268942eb9d51dc7e7b0f1044b0225",
+  "sha256_plain": "e544d83e4797f6f7eea1a868b8d0cca614a5e82da1ff10d2237d0f40cf1c1602",
+  "enc_alg": "aes-256-gcm",
+  "min_from_version": null,
+  "requires_backend": null,
+  "min_schema": null,
+  "source_repo": "https://github.com/IDomLaz/ACOREMP_backend.git",
+  "source_commit": "cda46ca313dd81fa85f924981f020d9b9423da1d",
+  "source_tag": "v0.1.36",
+  "published_at": "2026-12-14T17:19:29.0836190Z",
+  "notes": "Preparación de vales desde la app (D114):\n- GET /pick-slips/preparing: vales en curso de la planta.\n- POST /pick-slips/{slip}/start: asigna el preparador del vale (STOPREH.PREUSR).\n- PUT /pick-slips/{slip}/lines/{line}/allocation: reparte la línea sobre los registros de stock elegidos y la marca como preparada.\n- POST /pick-slips/{slip}/deliverable: pasa el vale a «Entregable».\n- GET /pick-slips/{slip}/lines añade prepared, stockManaged, stockId y preparer; GET /stock añade stockId y admite log.pick_slip.\nRequiere en X3 los scripts YAPRHALL, YAPRHDLV, YAPRHUSR y YXSTKALL, sus publicaciones y las vistas YVSDHALL, YVSDHPRD, YVSDHPRH y YVSTO actualizadas (ver x3/scripts/README.md)."
+}
