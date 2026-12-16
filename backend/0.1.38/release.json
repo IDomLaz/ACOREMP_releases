@@ -17,5 +17,5 @@
   "source_commit": "e5cb4bdabbc22769704d6147e0567586313b222d",
   "source_tag": "v0.1.38",
   "published_at": "2026-12-16T15:37:23.1520481Z",
-  "notes": "Bultos de los vales de preparación (D116). ANTES de instalar, en el dossier del cliente: vistas YVTPA y YVSDHSPD, columna PACKABLE_0 en YVSDHPRD, script YAPRHDLV y publicación YAPRHDLVP. Sin PACKABLE_0 falla la preparación de vales. Ver docs/Backend/despliegue.md."
+  "notes": "Bultos de los vales de preparación (D116). Incluye también la impresión de informes y las etiquetas de recepción (D117, desde la 0.1.37).\nANTES de instalar, en el dossier del cliente (D116): vistas YVTPA y YVSDHSPD, columna PACKABLE_0 en YVSDHPRD, script YAPRHDLV y publicación YAPRHDLVP. Sin PACKABLE_0 falla la preparación de vales.\nSi se viene de una versión anterior a la 0.1.37 (D117): script YAIMP y su publicación, vista YVPTDLBE con permiso de lectura, e informe de etiquetas en los artículos (ITMMASTER.STULBEFMT) que declare vcrnum, vcrlin y lot.\nVer docs/Backend/despliegue.md."
 }
