@@ -1,0 +1,21 @@
+{
+  "component": "backend",
+  "version": "0.1.37",
+  "arch": "win-x64",
+  "channel": "piloto",
+  "client_id": null,
+  "download_url": "https://github.com/IDomLaz/ACOREMP_releases/releases/download/backend-v0.1.37-win-x64/acoremp-backend-0.1.37-win-x64.bin",
+  "asset": "acoremp-backend-0.1.37-win-x64.bin",
+  "size_bytes": 50333015,
+  "sha256_encrypted": "f8f5a9f051521997887cb2f9322b6c7ac0ee5355181a409e63165f04450e69af",
+  "sha256_plain": "8008ac148c0e2ddc1bd9bfd650af02a6cf19e18d4b886f9a0f83208401a1e132",
+  "enc_alg": "aes-256-gcm",
+  "min_from_version": null,
+  "requires_backend": null,
+  "min_schema": null,
+  "source_repo": "https://github.com/IDomLaz/ACOREMP_backend.git",
+  "source_commit": "80e0a9ac246d4702d74c64bad0ed217ff263f060",
+  "source_tag": "v0.1.37",
+  "published_at": "2026-12-16T12:18:06.1750319Z",
+  "notes": "Impresión de informes de X3 y etiquetas de recepción (D117):\n- POST /receipts/documents/{num}/lines/{line}/labels: imprime las etiquetas de una línea de recepción y un lote, con el informe del artículo (ITMMASTER.STULBEFMT) y el número de copias pedido.\n- POST /print: impresión genérica de los informes de X3 autorizados.\nRequiere en X3 el script YAIMP y su publicación (ver x3/scripts/README.md), la vista YVPTDLBE con permiso de lectura, y que el informe del artículo declare vcrnum, vcrlin y lot."
+}
