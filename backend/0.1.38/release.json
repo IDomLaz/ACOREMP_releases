@@ -1,0 +1,21 @@
+{
+  "component": "backend",
+  "version": "0.1.38",
+  "arch": "win-x64",
+  "channel": "piloto",
+  "client_id": null,
+  "download_url": "https://github.com/IDomLaz/ACOREMP_releases/releases/download/backend-v0.1.38-win-x64/acoremp-backend-0.1.38-win-x64.bin",
+  "asset": "acoremp-backend-0.1.38-win-x64.bin",
+  "size_bytes": 50370633,
+  "sha256_encrypted": "bfc9ab7dc3b273b350c589ccfbf70e23e92210c188e89905c39aef2a9260e2d4",
+  "sha256_plain": "3181d9866797645757ca2a402ae22d30b080a3df2d522b51ffc882c25fb3efef",
+  "enc_alg": "aes-256-gcm",
+  "min_from_version": null,
+  "requires_backend": null,
+  "min_schema": null,
+  "source_repo": "https://github.com/IDomLaz/ACOREMP_backend.git",
+  "source_commit": "e5cb4bdabbc22769704d6147e0567586313b222d",
+  "source_tag": "v0.1.38",
+  "published_at": "2026-12-16T15:37:23.1520481Z",
+  "notes": "Bultos de los vales de preparación (D116). ANTES de instalar, en el dossier del cliente: vistas YVTPA y YVSDHSPD, columna PACKABLE_0 en YVSDHPRD, script YAPRHDLV y publicación YAPRHDLVP. Sin PACKABLE_0 falla la preparación de vales. Ver docs/Backend/despliegue.md."
+}
