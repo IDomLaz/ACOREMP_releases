@@ -1,0 +1,21 @@
+{
+  "component": "backend",
+  "version": "0.1.39",
+  "arch": "win-x64",
+  "channel": "piloto",
+  "client_id": null,
+  "download_url": "https://github.com/IDomLaz/ACOREMP_releases/releases/download/backend-v0.1.39-win-x64/acoremp-backend-0.1.39-win-x64.bin",
+  "asset": "acoremp-backend-0.1.39-win-x64.bin",
+  "size_bytes": 50362533,
+  "sha256_encrypted": "be5ee95ef09f5cd671c536edb2d8869db15b5fdc2bf6d4adc8fbff5cbaa0af45",
+  "sha256_plain": "3d2770f7d80a730f69f2e3f86feb730399d4517a87f9e093954b2a059a3ab795",
+  "enc_alg": "aes-256-gcm",
+  "min_from_version": null,
+  "requires_backend": null,
+  "min_schema": null,
+  "source_repo": "https://github.com/IDomLaz/ACOREMP_backend.git",
+  "source_commit": "55cc7afcd7a78584a0537cbc916d07df0442eeed",
+  "source_tag": "v0.1.39",
+  "published_at": "2026-12-21T13:35:02.0231547Z",
+  "notes": "Evita entregas duplicadas: mientras un vale se envía a X3, o si no se pudo confirmar el resultado, se rechaza otro envío del mismo vale. Corrige las unidades: se puede recibir en una unidad de compra distinta de la de stock, en recepciones y en entrada varia, y la salida varia usa la unidad de stock del artículo. No necesita cambios en X3 respecto a la 0.1.38."
+}
