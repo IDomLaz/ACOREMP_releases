@@ -60,6 +60,7 @@ El canal es el del momento de publicar; el vigente está en Supabase.
 
 | Versión | Arquitectura | Canal | Publicada | SHA-256 del original |
 |---|---|---|---|---|
+| [0.4.0](acoapp/0.4.0/release.json) | any | piloto | 2026-12-21 | `f8ff7d237ebe…` |
 | [0.3.7](acoapp/0.3.7/release.json) | any | piloto | 2026-12-09 | `7d976368a70c…` |
 | [0.3.6](acoapp/0.3.6/release.json) | any | piloto | 2026-11-24 | `8d155f0e895a…` |
 | [0.3.5](acoapp/0.3.5/release.json) | any | piloto | 2026-11-12 | `e4a184fb7677…` |

@@ -1,0 +1,21 @@
+{
+  "component": "acoapp",
+  "version": "0.4.0",
+  "arch": "any",
+  "channel": "piloto",
+  "client_id": null,
+  "download_url": "https://github.com/IDomLaz/ACOREMP_releases/releases/download/acoapp-v0.4.0/acoapp-0.4.0.bin",
+  "asset": "acoapp-0.4.0.bin",
+  "size_bytes": 77412329,
+  "sha256_encrypted": "dc51fb107ee3d6d44e741cd6095fad268c8555525494560acbe813b288a00536",
+  "sha256_plain": "f8ff7d237ebeb678a7cbf3118fdfc39510769ad7e97824c70f15adeb7e6a3b27",
+  "enc_alg": "aes-256-gcm",
+  "min_from_version": null,
+  "requires_backend": "0.1.39",
+  "min_schema": null,
+  "source_repo": "https://github.com/IDomLaz/ACOREMP_logistica.git",
+  "source_commit": "fd1075e610461c0394a5fbeefc39bb177943cf6b",
+  "source_tag": "v0.4.0",
+  "published_at": "2026-12-21T13:32:52.0810430Z",
+  "notes": "Novedades: entregas desde vale de preparación, preparación de vales con bultos, e impresión de etiquetas al recibir. Mejoras en consultas de stock, cambio de stock, salida varia y lectura de códigos. Requiere el backend 0.1.39. Avisos: si una entrega se corta, recarga la lista y comprueba el vale en X3 antes de repetir; el mensaje pick_slip_busy significa que el vale aún se está procesando; antes de pulsar Finalizar, comprueba que las etiquetas han salido."
+}
